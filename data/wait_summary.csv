@@ -1,0 +1,7 @@
+station,service_date,matched_arrivals,median_wait_minutes,longest_wait_minutes,pct_over_10_minutes
+Landungsbrücken,2026-11-25,120,2.0,9.0,0.0
+Landungsbrücken,2026-11-28,120,2.0,4.0,0.0
+Rathaus,2026-11-25,120,2.0,9.0,0.0
+Rathaus,2026-11-28,120,2.0,4.0,0.0
+Schlump,2026-11-25,120,2.5,9.0,0.0
+Schlump,2026-11-28,120,2.0,4.0,0.0
